@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
   "label": "model zoo",
-  "message": "untested",
-  "color": "lightgrey"
+  "message": "passing (26.11.0.1)",
+  "color": "brightgreen"
 }
